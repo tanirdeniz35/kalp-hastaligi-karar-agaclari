@@ -22,6 +22,8 @@ Tablolar ve şekiller `ciktilar/` klasörüne yazılır.
 
 Beklenen sonuç `analiz_sonucu.txt` dosyasındadır.
 
+İki ağacın karşılaştırması (Tablo 8, McNemar testi, ROC-AUC farkının güven aralığı) için `python spss_modeler/karsilastirma.py veri.csv` komutunu çalıştırın. Betik SPSS modelini yeniden eğitmez; akıştaki ağacın kurallarını kullanır.
+
 ## Sınıf kodları
 
 Kaggle dosyasında hedef değişken, özgün UCI verisine göre ters kodlanmıştır: `target = 0` kalp hastalığı **var**, `target = 1` kalp hastalığı **yok**. Kesinlik ve duyarlılık, hastalık sınıfı (0) pozitif alınarak hesaplanır.
