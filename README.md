@@ -12,6 +12,16 @@ Yazarlar: Sefer Yazır, Deniz Tanır (Karabük Üniversitesi)
 
 Tablolar ve şekiller `ciktilar/` klasörüne yazılır.
 
+## SPSS Modeler analizi
+
+`spss_modeler/` klasörü, bölüm 6.9'daki C&R Tree analizini içerir (IBM SPSS Modeler 18; Gini, derinlik 4, budama yok).
+
+1. `python spss_modeler/veri_hazirla.py heart-disease.csv` komutuyla `veri.csv` dosyasını üretin.
+2. Dosyayı `C:/Kalp_Karar_Agaci/` klasörüne koyun ya da akıştaki kaynak düğümünde yolu değiştirin.
+3. `Kalp_Karar_Agaci.str` akışını Modeler'da açıp çalıştırın.
+
+Beklenen sonuç `analiz_sonucu.txt` dosyasındadır.
+
 ## Sınıf kodları
 
 Kaggle dosyasında hedef değişken, özgün UCI verisine göre ters kodlanmıştır: `target = 0` kalp hastalığı **var**, `target = 1` kalp hastalığı **yok**. Kesinlik ve duyarlılık, hastalık sınıfı (0) pozitif alınarak hesaplanır.
