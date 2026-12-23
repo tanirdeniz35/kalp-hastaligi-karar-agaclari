@@ -1,0 +1,22 @@
+Results for output field hastalik
+	Individual Models
+		Comparing $R-hastalik with hastalik
+			'bolme'            Egitim             Test          
+			Correct               213   % 88,38     44   % 72,13
+			Wrong                  28   % 11,62     17   % 27,87
+			Total                 241               61          
+
+			Coincidence Matrix for $R-hastalik (rows show actuals)
+				'bolme' = Egitim              0    1
+				0                           126    5
+				1                            23   87
+
+				'bolme' = Test             0    1
+				0                         29    4
+				1                         13   15
+
+	Evaluation Metrics
+		'bolme'                Egitim            Test        
+		Model                     AUC    Gini     AUC    Gini
+		$R-hastalik             0,956   0,913   0,806   0,613
+
